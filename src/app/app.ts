@@ -387,14 +387,14 @@ export class App implements OnInit, AfterViewInit {
       title: 'Special Relativity',
       issuer: 'Stanford University',
       date: '2024',
-      description: 'Advanced physics course on Einstein\'s Special Relativity and classical field theory, spanning the full mathematical framework from spacetime geometry to advanced relativistic formulations.',
+      description: 'Physics course on Einstein\'s Special Relativity and classical field theory, from spacetime geometry to advanced relativistic formulations.',
       photo: './assets/icons/stanford.webp'
     },
     {
       title: 'Explore Machine Learning',
       issuer: 'Google DSC',
       date: '2021',
-      description: 'Workshop series covering foundational machine learning concepts, supervised and unsupervised algorithms, neural networks, and practical model development workflows.',
+      description: 'Workshop series covering foundational machine learning concepts and practical model development workflows.',
       photo: './assets/icons/gdsc.webp',
       certificateUrl: './assets/certifications/explore_ml.pdf'
     }
