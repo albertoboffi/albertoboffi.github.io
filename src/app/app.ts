@@ -54,6 +54,14 @@ interface SkillCategory {
   items: SkillItem[];
 }
 
+interface CourseCertification {
+  title: string;
+  date: string;
+  description?: string;
+  photo: string;
+  certificateUrl?: string;
+}
+
 @Component({
   changeDetection: ChangeDetectionStrategy.OnPush,
   selector: 'app-root',
@@ -80,6 +88,7 @@ export class App implements OnInit, AfterViewInit {
     { id: 'experience', label: 'Current Role' },
     { id: 'education', label: 'Education' },
     { id: 'skills', label: 'Tech Stack' },
+    { id: 'certifications', label: 'Course & Certifications' },
     { id: 'blog', label: 'Blog' },
     { id: 'projects', label: 'Projects' },
     { id: 'extracurricular', label: 'Extracurricular' }
@@ -363,6 +372,21 @@ export class App implements OnInit, AfterViewInit {
     const category = this.skills.find(s => s.category === active);
     return category ? category.items : [];
   });
+
+  coursesAndCertifications: CourseCertification[] = [
+    {
+      title: 'Certification Title',
+      date: '2025',
+      description: 'Short description of the certification and skills covered.',
+      photo: './assets/icons/reply.webp',
+      certificateUrl: 'https://example.com/certificate'
+    },
+    {
+      title: 'Course Title',
+      date: '2024',
+      photo: './assets/icons/polimi.webp'
+    }
+  ];
 
   releasedProjects: Project[] = [
     {
