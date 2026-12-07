@@ -375,16 +375,24 @@ export class App implements OnInit, AfterViewInit {
 
   coursesAndCertifications: CourseCertification[] = [
     {
-      title: 'Certification Title',
-      date: '2025',
-      description: 'Short description of the certification and skills covered.',
-      photo: './assets/icons/reply.webp',
-      certificateUrl: 'https://example.com/certificate'
+      title: 'Building AI Agents and Agentic Workflows Specialization',
+      date: '2026',
+      description: 'Specialization covering autonomous AI agents, agentic workflows, and multi-agent orchestration using LangGraph, CrewAI, BeeAI, and AG2 (AutoGen).',
+      photo: './assets/icons/ibm.webp',
+      certificateUrl: 'https://www.credly.com/badges/4d37e077-435e-4699-af8c-03f1ec82ff61/public_url'
     },
     {
-      title: 'Course Title',
+      title: 'Special Relativity',
       date: '2024',
-      photo: './assets/icons/polimi.webp'
+      description: 'Advanced physics course on Einstein\'s Special Relativity and classical field theory, spanning the full mathematical framework from spacetime geometry to advanced relativistic formulations.',
+      photo: './assets/icons/stanford.webp'
+    },
+    {
+      title: 'Explore Machine Learning',
+      date: '2021',
+      description: 'Workshop series covering foundational machine learning concepts, supervised and unsupervised algorithms, neural networks, and practical model development workflows.',
+      photo: './assets/icons/gdsc.webp',
+      certificateUrl: './assets/certifications/explore_ml.pdf'
     }
   ];
 
