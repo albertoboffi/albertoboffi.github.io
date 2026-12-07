@@ -56,6 +56,7 @@ interface SkillCategory {
 
 interface CourseCertification {
   title: string;
+  issuer: string;
   date: string;
   description?: string;
   photo: string;
@@ -376,6 +377,7 @@ export class App implements OnInit, AfterViewInit {
   coursesAndCertifications: CourseCertification[] = [
     {
       title: 'Building AI Agents and Agentic Workflows Specialization',
+      issuer: 'IBM',
       date: '2026',
       description: 'Specialization covering autonomous AI agents, agentic workflows, and multi-agent orchestration using LangGraph, CrewAI, BeeAI, and AG2 (AutoGen).',
       photo: './assets/icons/ibm.webp',
@@ -383,12 +385,14 @@ export class App implements OnInit, AfterViewInit {
     },
     {
       title: 'Special Relativity',
+      issuer: 'Stanford University',
       date: '2024',
       description: 'Advanced physics course on Einstein\'s Special Relativity and classical field theory, spanning the full mathematical framework from spacetime geometry to advanced relativistic formulations.',
       photo: './assets/icons/stanford.webp'
     },
     {
       title: 'Explore Machine Learning',
+      issuer: 'Google DSC',
       date: '2021',
       description: 'Workshop series covering foundational machine learning concepts, supervised and unsupervised algorithms, neural networks, and practical model development workflows.',
       photo: './assets/icons/gdsc.webp',
