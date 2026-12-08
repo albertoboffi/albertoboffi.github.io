@@ -327,7 +327,7 @@ export class App implements OnInit, AfterViewInit {
       ]
     },
     {
-      category: 'Hardware',
+      category: 'Embedded',
       items: [
         { name: 'VHDL', url: 'https://img.shields.io/badge/VHDL-0071C5?style=flat-square&logo=intel&logoColor=white' },
         { name: 'C', url: 'https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white' },
@@ -387,7 +387,7 @@ export class App implements OnInit, AfterViewInit {
       title: 'Special Relativity',
       issuer: 'Stanford University',
       date: '2024',
-      description: 'Physics course on Einstein\'s Special Relativity and classical field theory, from spacetime geometry to advanced relativistic formulations.',
+      description: 'Physics course on Einstein\'s Special Relativity and classical field theory. Required to conduct my master\'s thesis research.',
       photo: './assets/icons/stanford.webp'
     },
     {
