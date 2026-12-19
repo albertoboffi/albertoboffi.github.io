@@ -37,15 +37,15 @@
       </div>
     </aside>
 
-    <main class="flex-1 max-w-2xl space-y-14 md:space-y-14 leading-relaxed">
+    <main class="flex-1 min-w-0 max-w-2xl space-y-14 md:space-y-14 leading-relaxed">
 
       <!-- Header / About -->
       <section id="about" class="space-y-4 scroll-m-20">
         <div class="flex items-center gap-5 pb-2">
           <img [src]="about.photo" alt="Profile photo"
             class="w-20 h-20 rounded-full object-cover bg-gray-100 shrink-0" />
-          <div>
-            <h1 class="text-2xl font-bold tracking-tight">{{about.greet}}</h1>
+          <div class="min-w-0">
+            <h1 class="text-[17px] sm:text-2xl font-bold tracking-tight">{{about.greet}}</h1>
             <p class="text-sm text-gray-500 mt-1">{{about.role}}</p>
           </div>
         </div>
@@ -152,17 +152,18 @@
         </h2>
         <div class="space-y-8">
           @for (exp of workExperience; track exp.company) {
-          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6">
+          <article class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-3 sm:gap-x-6 sm:gap-y-0 sm:grid-rows-[auto_1fr] text-sm">
             <img [src]="exp.photo" alt="{{exp.company}} logo"
-              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 sm:mt-1" />
-            <div class="flex-1 space-y-1 text-sm">
-              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 sm:mt-1 sm:row-span-2" />
+            <div class="min-w-0 space-y-1 self-center sm:self-start">
+              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-0.5 sm:gap-1">
                 <h3 class="font-bold text-gray-900">{{exp.company}}</h3>
-                <span class="text-xs text-gray-500 shrink-0 sm:mt-0 mt-1">{{exp.date}}</span>
+                <span class="text-xs text-gray-500 shrink-0">{{exp.date}}</span>
               </div>
-              <p class="text-gray-600 font-medium pb-1">{{exp.role}}</p>
-              <p class="text-gray-700 leading-relaxed whitespace-pre-line" [innerHTML]="exp.description"></p>
+              <p class="text-gray-600 font-medium sm:pb-1">{{exp.role}}</p>
             </div>
+            <p class="col-span-2 sm:col-span-1 sm:col-start-2 min-w-0 sm:mt-1 text-gray-700 leading-relaxed whitespace-pre-line"
+              [innerHTML]="exp.description"></p>
           </article>
           }
         </div>
@@ -175,19 +176,19 @@
         </h2>
         <div class="space-y-8">
           @for (edu of education; track edu.school) {
-          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6">
+          <article class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-3 sm:gap-x-6 sm:gap-y-0 sm:grid-rows-[auto_1fr] text-sm">
             <img [src]="edu.photo" alt="{{edu.school}} logo"
-              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 sm:mt-1" />
-            <div class="flex-1 space-y-1 text-sm">
-              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
+              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 sm:mt-1 sm:row-span-2" />
+            <div class="min-w-0 space-y-1 self-center sm:self-start">
+              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-0.5 sm:gap-1">
                 <h3 class="font-bold text-gray-900">{{edu.school}}</h3>
-                <span class="text-xs text-gray-500 shrink-0 sm:mt-0 mt-1">{{edu.date}}</span>
+                <span class="text-xs text-gray-500 shrink-0">{{edu.date}}</span>
               </div>
-              <p class="text-gray-600 font-medium pb-1">{{edu.course}}</p>
-              @if (edu.description) {
-              <p class="text-gray-700 leading-relaxed whitespace-pre-line">{{edu.description}}</p>
-              }
+              <p class="text-gray-600 font-medium sm:pb-1">{{edu.course}}</p>
             </div>
+            @if (edu.description) {
+            <p class="col-span-2 sm:col-span-1 sm:col-start-2 min-w-0 sm:mt-1 text-gray-700 leading-relaxed whitespace-pre-line">{{edu.description}}</p>
+            }
           </article>
           }
         </div>
@@ -272,15 +273,18 @@
         </h2>
         <div class="space-y-8">
           @for (item of coursesAndCertifications; track item.title) {
-          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6">
+          <article class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-3 sm:gap-x-6 sm:gap-y-0 sm:grid-rows-[auto_1fr] text-sm">
             <img [src]="item.photo" [alt]="item.issuer + ' logo'"
-              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 border border-gray-100 sm:mt-1" />
-            <div class="flex-1 min-w-0 space-y-1 text-sm">
-              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 sm:gap-4">
+              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 border border-gray-100 sm:mt-1 sm:row-span-2" />
+            <div class="min-w-0 space-y-1 self-center sm:self-start">
+              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-0.5 sm:gap-4">
                 <h3 class="font-bold text-gray-900 leading-snug">{{item.title}}</h3>
                 <span class="text-xs text-gray-500 shrink-0">{{item.date}}</span>
               </div>
-              <p class="text-gray-600 font-medium pb-1">{{item.issuer}}</p>
+              <p class="text-gray-600 font-medium sm:pb-1">{{item.issuer}}</p>
+            </div>
+            @if (item.description || item.certificateUrl) {
+            <div class="col-span-2 sm:col-span-1 sm:col-start-2 min-w-0 sm:mt-1 space-y-1">
               @if (item.description) {
               <p class="text-gray-700 leading-relaxed whitespace-pre-line">{{item.description}}</p>
               }
@@ -300,6 +304,7 @@
               </div>
               }
             </div>
+            }
           </article>
           }
         </div>
@@ -320,7 +325,7 @@
                 <img [src]="post.photo" alt="{{post.title}}"
                   class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
               </a>
-              <div class="p-3.5 sm:p-5 space-y-2 flex-1 flex flex-col justify-center">
+              <div class="p-3.5 sm:p-5 space-y-2 flex-1 min-w-0 flex flex-col justify-center">
                 <h3 class="text-[15px] sm:text-base font-bold text-gray-900 leading-snug">
                   <a [href]="post.link" target="_blank" class="hover:text-gray-600 transition-colors">
                     {{post.title}}
@@ -332,7 +337,7 @@
                 </h3>
                 <p class="text-[13px] sm:text-sm text-gray-700 leading-relaxed line-clamp-2 sm:line-clamp-none">
                   {{post.description}}</p>
-                <div class="flex items-center justify-between pt-1">
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
                   <a [href]="post.link" target="_blank"
                     class="inline-flex items-center gap-1.5 text-sm font-semibold text-gray-900 hover:text-gray-600 transition-colors group/link">
                     {{post.isSeries ? 'Read Articles' : 'Read Article'}}
@@ -713,18 +718,16 @@
         </h2>
         <div class="space-y-6">
           @for (extra of extracurricular; track extra.title) {
-          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6">
+          <article class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-3 sm:gap-x-6 sm:gap-y-0 sm:grid-rows-[auto_1fr]">
             <img [src]="extra.photo" alt="{{extra.title}}"
-              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 sm:mt-1" />
-            <div class="flex-1 space-y-1">
-              <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
-                <h3 class="font-bold text-gray-900">{{extra.title}}</h3>
-                @if (extra.date) {
-                <span class="text-xs text-gray-500 shrink-0 sm:mt-0 mt-1">{{extra.date}}</span>
-                }
-              </div>
-              <p class="text-sm text-gray-700 leading-relaxed">{{extra.description}}</p>
+              class="w-12 h-12 rounded-full object-cover shrink-0 bg-gray-100 sm:mt-1 sm:row-span-2" />
+            <div class="min-w-0 flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-0.5 sm:gap-1 self-center sm:self-start">
+              <h3 class="font-bold text-gray-900">{{extra.title}}</h3>
+              @if (extra.date) {
+              <span class="text-xs text-gray-500 shrink-0">{{extra.date}}</span>
+              }
             </div>
+            <p class="col-span-2 sm:col-span-1 sm:col-start-2 min-w-0 sm:mt-1 text-sm text-gray-700 leading-relaxed">{{extra.description}}</p>
           </article>
           }
         </div>
