@@ -89,7 +89,7 @@ export class App implements OnInit, AfterViewInit {
     { id: 'experience', label: 'Current Role' },
     { id: 'education', label: 'Education' },
     { id: 'skills', label: 'Tech Stack' },
-    { id: 'certifications', label: 'Course & Certifications' },
+    { id: 'certifications', label: 'Certifications' },
     { id: 'blog', label: 'Blog' },
     { id: 'projects', label: 'Projects' },
     { id: 'extracurricular', label: 'Extracurricular' }
